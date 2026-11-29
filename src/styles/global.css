@@ -482,7 +482,7 @@ h2 { font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; max-width: 22ch; }
 
 .academy-category-footer {
   text-align: center;
-  margin-top: 60px;
+  margin-top: 40px;
 }
 
 /* Responsive */
