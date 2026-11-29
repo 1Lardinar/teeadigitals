@@ -330,3 +330,186 @@ h2 { font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; max-width: 22ch; }
   html { scroll-behavior: auto; } .reveal { opacity: 1; transform: none; transition: none; }
   .slide { animation: none; } * { transition-duration: .01ms !important; }
 }
+
+/* ---------- TEEAcademy Course Categories ---------- */
+
+.academy-categories {
+  padding: 88px 0;
+  background: var(--bg);
+}
+
+.academy-categories .academy-category-heading {
+  max-width: 700px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.academy-categories .academy-category-heading h2 {
+  margin-inline: auto;
+}
+
+.academy-categories .academy-category-heading p {
+  color: var(--muted);
+  font-size: 18px;
+  margin: 14px auto 0;
+}
+
+/* Category grid */
+
+.academy-category-card {
+  padding: 0 !important;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.academy-category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+/* Category image */
+
+.academy-category-image,
+.academy-category-placeholder {
+  width: 100%;
+  height: 215px;
+  overflow: hidden;
+}
+
+.academy-category-image {
+  background: var(--art-field);
+}
+
+.academy-category-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.academy-category-card:hover .academy-category-image img {
+  transform: scale(1.045);
+}
+
+.academy-category-placeholder {
+  display: grid;
+  place-items: center;
+  background: var(--lilac-soft);
+  color: var(--at);
+}
+
+/* Category information */
+
+.academy-category-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 26px;
+}
+
+.academy-category-meta {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.academy-category-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--green-soft);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.academy-category-content h3 {
+  font-family: var(--head);
+  font-size: 23px;
+  line-height: 1.2;
+  color: var(--at);
+  margin: 0 0 12px;
+}
+
+.academy-category-content p {
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.7;
+  margin: 0 0 24px;
+  flex: 1;
+}
+
+/* Category link */
+
+.academy-category-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  align-self: flex-start;
+  color: var(--at);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  transition: gap .2s ease, color .2s ease;
+}
+
+.academy-category-link:hover {
+  color: var(--green);
+  gap: 14px;
+}
+
+/* Loading and empty states */
+
+.academy-category-status {
+  text-align: center;
+  padding: 55px 24px;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+/* Bottom category CTA */
+
+.academy-category-footer {
+  text-align: center;
+  margin-top: 44px;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  .academy-categories {
+    padding: 60px 0;
+  }
+
+  .academy-category-image,
+  .academy-category-placeholder {
+    height: 190px;
+  }
+
+  .academy-category-content {
+    padding: 22px;
+  }
+
+  .academy-categories .academy-category-heading {
+    margin-bottom: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-category-card,
+  .academy-category-image img,
+  .academy-category-link {
+    transition: none;
+  }
+}

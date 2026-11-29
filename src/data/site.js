@@ -8,7 +8,7 @@ export const SITE = {
   whatsapp: "", // international format, digits only, e.g. "2348012345678"
   handle: "@teeadigitals",
   location: "Port Harcourt, Nigeria",
-  academyUrl: "https://eduhub.teeawebs.com",
+  academyUrl: "https://ehub.teeawebs.com/courses/all",
   founder: "Esther Eninine Adu",
   year: 2026,
 };
