@@ -335,7 +335,6 @@ h2 { font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; max-width: 22ch; }
 
 .academy-categories {
   padding: 88px 0;
-  margin-bottom: 88px;
   background: var(--bg);
 }
 
@@ -483,7 +482,7 @@ h2 { font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; max-width: 22ch; }
 
 .academy-category-footer {
   text-align: center;
-  margin-top: 44px;
+  margin-top: 60px;
 }
 
 /* Responsive */
@@ -505,6 +504,7 @@ h2 { font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; max-width: 22ch; }
   .academy-categories .academy-category-heading {
     margin-bottom: 30px;
   }
+  
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -209,7 +209,7 @@ export default function Academy() {
                 ))}
               </div>
 
-              <Reveal className="center-block" style={{ marginTop: 45 }}>
+              <Reveal className="center-block academy-category-footer">
                 <a
                   className="btn green"
                   href={SITE.academyUrl}
@@ -219,7 +219,7 @@ export default function Academy() {
                   Browse all courses
                   <Icon name="arrow-right" size={17} />
                 </a>
-              </Reveal>
+            </Reveal>
             </>
           ) : (
             <div className="center-block" style={{ padding: "45px 0" }}>
