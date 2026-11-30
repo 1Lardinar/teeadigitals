@@ -135,7 +135,7 @@ export function Insights() {
                 return (
                   <Reveal key={article.uuid || article.id} delay={index * 80}>
                     <Link
-                      to={`/insights/${article.slug}`}
+                      to={`https://ehub.teeawebs.com/read/blogs/${article.uuid}`}
                       className="post"
                     >
                       <div className="insight-cover">

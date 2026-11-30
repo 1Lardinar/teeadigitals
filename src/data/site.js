@@ -5,12 +5,12 @@ export const SITE = {
   name: "TEEA Digitals",
   tagline: "Digital footprint strategy for ambitious brands",
   email: "support@teeawebs.com", // e.g. "hello@yourdomain.com"
-  whatsapp: "", // international format, digits only, e.g. "2348012345678"
+  whatsapp: "+2348166461026", // international format, digits only, e.g. "2348012345678"
   handle: "@teeadigitals",
   location: "Port Harcourt, Nigeria",
   academyUrl: "https://ehub.teeawebs.com/courses/all",
   founder: "Esther Eninine Adu",
-  year: 2026,
+  year: 2025,
 };
 
 export const NAV = [

@@ -100,23 +100,13 @@ export function DecisionArt() {
 /* Abstract founder portrait (illustration, not a photograph). */
 export function FounderArt() {
   return (
-    <svg className="art founder-art" viewBox="0 0 320 360" role="img" aria-label="Illustrated portrait placeholder for Esther Eninine Adu">
-      <defs>
-        <linearGradient id="fa-bg" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#4B1FA8" /><stop offset=".65" stopColor="#7C4DFF" /><stop offset="1" stopColor="#3DDC97" />
-        </linearGradient>
-      </defs>
-      <rect width="320" height="360" rx="36" fill="url(#fa-bg)" />
-      <circle cx="260" cy="70" r="70" fill="rgba(255,255,255,.1)" />
-      <circle cx="40" cy="320" r="90" fill="rgba(255,255,255,.08)" />
-      <path d="M60 360c0-70 45-110 100-110s100 40 100 110z" fill="#2B1066" />
-      <path d="M130 250c4 22 56 22 60 0l-8-24h-44z" fill="#E8C4A0" />
-      <ellipse cx="160" cy="180" rx="50" ry="58" fill="#F2D0AE" />
-      <path d="M108 170c-6-60 40-84 66-76 34 6 48 36 38 80-8-28-24-44-56-44-24 0-40 14-48 40z" fill="#1B1230" />
-      <circle cx="140" cy="186" r="4" fill="#1B1230" /><circle cx="180" cy="186" r="4" fill="#1B1230" />
-      <path d="M142 210c10 9 26 9 36 0" stroke="#9B4E3A" strokeWidth="4" fill="none" strokeLinecap="round" />
-      <g fill="#C8B6F5"><circle cx="48" cy="52" r="6" /><circle cx="68" cy="34" r="4" /><circle cx="90" cy="24" r="3" /></g>
-    </svg>
+    <div className="art founder-art">
+      <img
+        src="/images/esther-founder.jpg"
+        alt="Esther Eninine Adu"
+        className="founder-photo"
+      />
+    </div>  
   );
 }
 
