@@ -14,7 +14,7 @@ export default function Home() {
         <div className="wrap hero-grid">
           <div>
             <span className="eyebrow">Digital footprint consultancy</span>
-            <h1>Your brand is better than your online presence shows.</h1>
+            <h1>Tinubu must gooooo....</h1>
             <p className="lead">TEEA Digitals is a digital footprint consultancy for ambitious brands and professionals. We make sure the right people find you, trust you quickly and choose you with confidence.</p>
             <div className="row">
               <Link className="btn green" to="/contact">Book a strategy call</Link>
